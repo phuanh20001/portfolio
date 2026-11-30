@@ -39,6 +39,9 @@ export default function Home() {
       <div className="lg:grid lg:grid-cols-2 lg:items-center lg:gap-16">
         <header>
           <Reveal>
+            <img src={profile.photo} width={112} height={112} alt={`Photo of ${profile.name}`} className="mb-5 h-24 w-24 sm:h-28 sm:w-28 rounded-full border border-gray-200 dark:border-gray-700" />
+          </Reveal>
+          <Reveal>
             <span className="inline-flex items-center gap-2 rounded-full border border-gray-200 dark:border-gray-700 bg-gray-50/70 dark:bg-gray-800/50 px-3 py-1 text-xs font-medium text-gray-600 dark:text-gray-400">
               <span className="relative flex h-2 w-2">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-500 opacity-75" />

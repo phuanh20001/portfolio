@@ -8,6 +8,7 @@
 
 export const profile = {
   name: 'Ngoc Phu Anh Nguyen',
+  photo: '/photo.webp',
   // The one line under your name: role + specialty.
   tagline: 'Full-stack developer building and running the systems a business trades on, especially anything that touches money.',
   location: 'ACT, Australia',
@@ -132,11 +133,6 @@ export const profile = {
       qualification: 'Bachelor of English Pedagogy',
       institution: 'Saigon University, Vietnam',
       period: '2018–2023',
-    },
-    {
-      qualification: 'ACS Professional Year Program (ICT)',
-      institution: 'QIBA (Queensland International Business Academy), Canberra, ACT',
-      period: 'In progress',
     },
   ],
 }
