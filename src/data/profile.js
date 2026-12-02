@@ -57,7 +57,7 @@ export const profile = {
       role: 'Software Engineer (Maintenance and Support)',
       company: 'Ichi Cafe',
       location: 'Kippax, ACT',
-      period: '2026–Present',
+      period: 'Sep 2026–Present',
       points: ["Maintain Muster POS, the cafe's till, and build its website and online ordering."],
     },
     {
