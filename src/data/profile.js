@@ -86,7 +86,7 @@ export const profile = {
       company: 'Onyamarks',
       period: 'Nov 2025–Feb 2026',
       points: [
-        'Designed front-end layouts in Canva and made small code changes for a web design and SEO agency; supported its SEO work, including Google Business Profile updates.',
+        'Designed front-end layouts in Canva and helped code front-end changes for a web design and SEO agency; supported its SEO work, including Google Business Profile updates and optimising client sites’ indexing in Google Search Console.',
       ],
     },
     {
